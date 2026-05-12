@@ -42,3 +42,15 @@ idx = 3
 ```
 
 The value assigned to variable `idx` is 3, which indicates the `close` price column in the DataFrame `data`
+
+# Q6
+
+```python
+## data splitted for training
+data_train = data.iloc[0 : days_total-days_oneYear, idx:idx+1].values #???
+
+## data splitted for test
+data_test  = data.iloc[days_total-days_oneYear : , idx:idx+1].values  #???
+```
+
+The code I write to replace the first ??? in the above code line is: days_total-days_oneYear and the code I write to replace the second ??? in the above code line is: idx and idx+1
