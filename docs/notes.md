@@ -34,3 +34,11 @@ days_oneYear = 22 * 12
 ```
 
 The number of trading days in 1 year is 264
+
+# Q5
+
+```python
+idx = 3
+```
+
+The value assigned to variable `idx` is 3, which indicates the `close` price column in the DataFrame `data`
