@@ -3,3 +3,26 @@
 ```python
 from tensorflow.keras import layers, optimizers
 ```
+
+# Q2
+
+```python
+data.shape
+```
+
+THe total nubmer of records is 2428
+
+# Q3
+
+```python
+
+data.head(5)
+
+data.tail(5)
+```
+
+```python
+data[data["date"] == "2021-05-18"]["close"].iloc[0]
+```
+
+The closing stock price on 2021-05-18 is 2059.31
