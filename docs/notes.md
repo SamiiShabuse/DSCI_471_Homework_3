@@ -26,3 +26,11 @@ data[data["date"] == "2021-05-18"]["close"].iloc[0]
 ```
 
 The closing stock price on 2021-05-18 is 2059.31
+
+# Q4
+
+```python
+days_oneYear = 22 * 12 
+```
+
+The number of trading days in 1 year is 264
